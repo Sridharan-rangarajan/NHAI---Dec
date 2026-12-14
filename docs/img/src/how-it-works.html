@@ -1,0 +1,94 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  :root { --bg: #0D1F3F; --card: #12284B; --line: #24406B; --amber: #F5A623; --blue: #3F7FE6; --blue-soft: #5E9BF2; --ink: #FFFFFF; --sub: #C3CFE3; --muted: #9FB0CC; }
+  html, body { margin: 0; width: 1280px; height: 648px; overflow: hidden; }
+  body { background: radial-gradient(1200px 600px at 75% 0%, #12284F 0%, var(--bg) 60%); color: var(--ink);
+         font-family: "Segoe UI Variable Display", "Segoe UI", sans-serif; position: relative; }
+  .gridbg { position: absolute; inset: 0; background-image: linear-gradient(rgba(160,185,225,0.045) 1px, transparent 1px), linear-gradient(90deg, rgba(160,185,225,0.045) 1px, transparent 1px); background-size: 48px 48px; }
+  .deco { position: absolute; inset: 0; }
+  .wrap { position: absolute; left: 56px; right: 56px; top: 54px; }
+  .eyebrow { display: flex; align-items: center; gap: 18px; font-size: 13px; font-weight: 600; letter-spacing: 0.32em; color: var(--blue-soft); }
+  .eyebrow i { width: 46px; height: 3px; background: var(--amber); border-radius: 2px; display: block; }
+  h1 { margin: 12px 0 0; font-size: 64px; font-weight: 700; letter-spacing: -0.02em; line-height: 1; }
+  .lede { margin: 14px 0 0; font-size: 22px; color: var(--sub); font-weight: 400; }
+
+  .steps { margin-top: 44px; display: grid; grid-template-columns: 1fr 34px 1fr 34px 1fr; align-items: stretch; }
+  .arrow { display: grid; place-items: center; color: var(--blue-soft); }
+  .step { background: rgba(18,40,75,0.92); border: 1px solid var(--line); border-left: 4px solid var(--blue); border-radius: 10px; padding: 20px 22px 18px; }
+  .step.first { border-left-color: var(--amber); }
+  .st-top { display: flex; gap: 16px; align-items: flex-start; }
+  .num { width: 42px; height: 42px; border-radius: 50%; background: var(--amber); color: #0D1F3F; font-weight: 700; font-size: 22px; display: grid; place-items: center; flex: none; }
+  .st-top h3 { margin: 0; font-size: 25px; font-weight: 600; line-height: 1.1; }
+  .st-top p { margin: 6px 0 0; font-size: 15px; color: var(--sub); }
+  .step hr { border: 0; border-top: 1px solid var(--line); margin: 16px 0 12px; }
+  .step .detail { margin: 0; font-size: 14.5px; line-height: 1.4; color: var(--sub); }
+
+  .strip { margin-top: 36px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: rgba(18,40,75,0.45);
+           display: grid; grid-template-columns: 2.5fr 1fr 1fr 1fr; padding: 20px 0; }
+  .it { display: flex; gap: 16px; padding: 0 20px; border-left: 1px solid var(--line); }
+  .it:first-child { border-left: 0; padding-left: 14px; }
+  .it svg { flex: none; width: 34px; height: 34px; stroke: var(--blue-soft); fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; margin-top: 2px; }
+  .it:first-child svg { width: 46px; height: 46px; padding-right: 18px; border-right: 1px solid var(--line); }
+  .it h4 { margin: 0 0 5px; font-size: 16px; font-weight: 600; }
+  .it:first-child h4 { font-size: 17px; white-space: nowrap; }
+  .it p { margin: 0; font-size: 13.5px; line-height: 1.4; color: var(--sub); }
+
+  .foot { position: absolute; left: 56px; right: 56px; bottom: 30px; display: flex; align-items: center; gap: 26px; }
+  .foot b { font-size: 13px; font-weight: 700; letter-spacing: 0.24em; color: var(--amber); white-space: nowrap; }
+  .foot i { flex: 1; height: 1px; background: var(--line); display: block; }
+</style></head>
+<body>
+  <div class="gridbg"></div>
+  <svg class="deco" viewBox="0 0 1280 648" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M900 250 L1300 -20" stroke="rgba(63,127,230,0.14)" stroke-width="46" stroke-linecap="round"/>
+    <path d="M1000 260 L1300 70" stroke="rgba(245,166,35,0.40)" stroke-width="7" stroke-linecap="round"/>
+    <path d="M1080 230 L1300 110" stroke="rgba(63,127,230,0.18)" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-20 600 L70 550" stroke="rgba(63,127,230,0.30)" stroke-width="14" stroke-linecap="round"/>
+    <path d="M-20 648 L40 608" stroke="rgba(245,166,35,0.45)" stroke-width="7" stroke-linecap="round"/>
+  </svg>
+
+  <div class="wrap">
+    <div class="eyebrow"><i></i>THE WORKFLOW</div>
+    <h1>How it works</h1>
+    <p class="lede">From DPR documents to findings an officer can verify.</p>
+
+    <div class="steps">
+      <div class="step first">
+        <div class="st-top"><div class="num">1</div><div><h3>Read</h3><p>Every value, with its source.</p></div></div>
+        <hr><p class="detail">Schedules, drawings, reports, estimate and KMZ: tables, text, OCR and Excel formulas.</p>
+      </div>
+      <div class="arrow"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></div>
+      <div class="step">
+        <div class="st-top"><div class="num">2</div><div><h3>Check</h3><p>56 rules in 11 packs.</p></div></div>
+        <hr><p class="detail">Chainages aligned, then cross-checked against each other, IRC and the cited circulars.</p>
+      </div>
+      <div class="arrow"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></div>
+      <div class="step">
+        <div class="st-top"><div class="num">3</div><div><h3>Review</h3><p>The officer decides.</p></div></div>
+        <hr><p class="detail">Accept, reject or ask the consultant, then export to Excel, PDF and JSON.</p>
+      </div>
+    </div>
+
+    <div class="strip">
+      <div class="it">
+        <svg viewBox="0 0 24 24"><path d="M12 3 3 7.5 12 12l9-4.5z"/><path d="M3 12l9 4.5 9-4.5"/><path d="M3 16.5 12 21l9-4.5"/></svg>
+        <div><h4>Semantic layer for any consultant's table layout</h4><p>A lexicon proposes what each column means and the cell values must confirm it. An optional AI model labels only the columns left over, under the same value check.</p></div>
+      </div>
+      <div class="it">
+        <svg viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 4.2 3 7.6 7 9 4-1.4 7-4.8 7-9V6z"/><path d="m9 12 2 2 4-4"/></svg>
+        <div><h4>Evidence</h4><p>Every finding cites its page or cell.</p></div>
+      </div>
+      <div class="it">
+        <svg viewBox="0 0 24 24"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7 2.5 13a3 3 0 0 0 5 0z"/><path d="M19 7l-2.5 6a3 3 0 0 0 5 0z"/></svg>
+        <div><h4>Deterministic</h4><p>Same documents, same findings.</p></div>
+      </div>
+      <div class="it">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="1.5"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg>
+        <div><h4>Coverage stated</h4><p>Checks not run are listed, never passed.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot"><b>AI LOCATES · CODE MEASURES · EVIDENCE DECIDES</b><i></i></div>
+</body></html>
