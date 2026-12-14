@@ -67,15 +67,25 @@
 ## How it works
 
 ```mermaid
-flowchart LR
-    A["DPR documents<br/>schedules · drawings · reports<br/>curve report · estimate · KMZ"] --> B["Readers<br/>PDF tables, text, OCR,<br/>Excel formulas"]
-    B --> C["Facts<br/>each value with its<br/>page, sheet or cell"]
-    C --> D["Chainage alignment<br/>existing ↔ design"]
-    D --> E["56 rules in 11 packs<br/>+ requirements register<br/>(IRC, MoRTH, circulars)"]
-    E --> F["Observations<br/>severity · evidence ·<br/>requirement · action"]
-    F --> G["Officer review<br/>accept · reject · ask"]
-    G --> H["Excel register<br/>PDF report · JSON"]
-    S["Semantic layer<br/>lexicon + value checks<br/>(+ optional AI labels)"] -.-> B
+flowchart TB
+    subgraph R["1 · Read"]
+        direction LR
+        A["DPR documents<br/>PDF · Excel · KMZ"] --> B["Readers<br/>tables · text · OCR · formulas"] --> C["Facts<br/>value + page / cell"]
+    end
+    subgraph K["2 · Check"]
+        direction LR
+        D["Chainage alignment<br/>existing ↔ design"] --> E["56 rules · 11 packs<br/>IRC · MoRTH · circulars"] --> F["Observations<br/>severity + evidence"]
+    end
+    subgraph O["3 · Officer"]
+        direction LR
+        G["Review<br/>accept · reject · ask"] --> H["Export<br/>Excel · PDF · JSON"]
+    end
+    R --> K --> O
+    S(["Semantic layer: lexicon + value checks,<br/>optional AI column labels"]) -.-> B
+    classDef step fill:#102A4C,stroke:#3B7DD8,color:#fff
+    classDef ai fill:#FEF3E0,stroke:#F59E1B,color:#102A4C
+    class A,B,C,D,E,F,G,H step
+    class S ai
 ```
 
 | Pack | What it checks |
