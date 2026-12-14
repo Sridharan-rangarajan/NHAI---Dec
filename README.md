@@ -66,27 +66,7 @@
 
 ## How it works
 
-```mermaid
-flowchart TB
-    subgraph R["1 · Read"]
-        direction LR
-        A["DPR documents<br/>PDF · Excel · KMZ"] --> B["Readers<br/>tables · text · OCR · formulas"] --> C["Facts<br/>value + page / cell"]
-    end
-    subgraph K["2 · Check"]
-        direction LR
-        D["Chainage alignment<br/>existing ↔ design"] --> E["56 rules · 11 packs<br/>IRC · MoRTH · circulars"] --> F["Observations<br/>severity + evidence"]
-    end
-    subgraph O["3 · Officer"]
-        direction LR
-        G["Review<br/>accept · reject · ask"] --> H["Export<br/>Excel · PDF · JSON"]
-    end
-    R --> K --> O
-    S(["Semantic layer: lexicon + value checks,<br/>optional AI column labels"]) -.-> B
-    classDef step fill:#102A4C,stroke:#3B7DD8,color:#fff
-    classDef ai fill:#FEF3E0,stroke:#F59E1B,color:#102A4C
-    class A,B,C,D,E,F,G,H step
-    class S ai
-```
+<p align="center"><img src="docs/img/pipeline.png" alt="Pipeline: read documents into facts with their source, check them with 56 rules, officer reviews and exports" width="100%"></p>
 
 | Pack | What it checks |
 |---|---|
