@@ -64,9 +64,9 @@
   </tr>
 </table>
 
-## How it works
+<a id="how-it-works"></a>
 
-<p align="center"><img src="docs/img/pipeline.png" alt="Pipeline: read documents into facts with their source, check them with 56 rules, officer reviews and exports" width="100%"></p>
+<p align="center"><img src="docs/img/how-it-works.png" alt="How it works: 1 Read: every value with its source. 2 Check: 56 rules in 11 packs. 3 Review: the officer decides, then exports to Excel, PDF and JSON. Semantic layer, evidence, deterministic, coverage stated." width="100%"></p>
 
 | Pack | What it checks |
 |---|---|
