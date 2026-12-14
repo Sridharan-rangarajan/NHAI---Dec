@@ -20,7 +20,7 @@
   <a href="docs/DEMO.md">Demo script</a>
 </p>
 
----
+<br>
 
 **DPR Sentinel reads a highway DPR the way an appraising officer does.** It reads the technical schedules, drawings, curve reports, cost estimate and reports. It cross-checks them against each other and against IRC limits, and produces a register of observations. Every observation cites both sides of the discrepancy: document, page or sheet!cell, the value, and a highlighted crop of the source.
 
@@ -29,20 +29,20 @@
 
 ## Results on the sample DPR
 
-*NH-753B, GJ/MH border to Netrang, 56.23 km. All numbers come from [docs/RESULTS.md](docs/RESULTS.md), which is generated from the outputs.*
+**NH-753B, GJ/MH border to Netrang · 56.23 km · 14 documents.** Every number below is generated from the outputs into [docs/RESULTS.md](docs/RESULTS.md).
 
 <table>
   <tr>
-    <td align="center" width="25%"><h2>105</h2>observations<br><sub>2 Critical · 33 Major · 47 Minor · 23 Advisory</sub></td>
-    <td align="center" width="25%"><h2>4,461</h2>facts extracted<br><sub>each with its page, sheet or cell</sub></td>
-    <td align="center" width="25%"><h2>22 / 22</h2>planted defects found<br><sub>6 of 6 harmless edits: no false finding</sub></td>
-    <td align="center" width="25%"><h2>103 / 105</h2>findings confirmed<br><sub>against the cited pages and cells; 2 inconclusive</sub></td>
+    <td align="center" width="25%"><h3>105</h3>observations<br><sub>2 Critical · 33 Major · 47 Minor · 23 Advisory</sub></td>
+    <td align="center" width="25%"><h3>4,461</h3>facts extracted<br><sub>each with its page, sheet or cell</sub></td>
+    <td align="center" width="25%"><h3>22 / 22</h3>planted defects found<br><sub>6 of 6 harmless edits: no false finding</sub></td>
+    <td align="center" width="25%"><h3>103 / 105</h3>findings confirmed<br><sub>against the cited pages and cells; 2 inconclusive</sub></td>
   </tr>
   <tr>
-    <td align="center"><h2>14</h2>documents read<br><sub>schedules, drawings, curve reports, KMZ, estimate, reports</sub></td>
-    <td align="center"><h2>179 / 179</h2>structures matched<br><sub>Schedule B with Plan & Profile and with the estimate</sub></td>
-    <td align="center"><h2>20</h2>findings on 4 unseen DPRs<br><sub>other consultants; all checked true</sub></td>
-    <td align="center"><h2>184 / 193</h2>table columns read with AI<br><sub>1 wrong; 122 without any model</sub></td>
+    <td align="center"><h3>14</h3>documents read<br><sub>schedules, drawings, curve reports, KMZ, estimate, reports</sub></td>
+    <td align="center"><h3>179 / 179</h3>structures matched<br><sub>Schedule B with Plan & Profile and with the estimate</sub></td>
+    <td align="center"><h3>20</h3>findings on 4 unseen DPRs<br><sub>other consultants; all checked true</sub></td>
+    <td align="center"><h3>184 / 193</h3>table columns read with AI<br><sub>1 wrong; 122 without any model</sub></td>
   </tr>
 </table>
 
@@ -68,15 +68,7 @@
 
 <p align="center"><img src="docs/img/pipeline.png" alt="Pipeline: read documents into facts with their source, check them with 56 rules, officer reviews and exports" width="100%"></p>
 
-| Pack | What it checks |
-|---|---|
-| **TCS** | Cross-section schedule continuity, lengths, coverage, drawings, drawing numbers vs titles |
-| **Structures** | Schedule B vs Plan & Profile vs estimate: spans, types, counts, clearances |
-| **Alignment · IRC** | Curve radii, superelevation, side friction, sight distance against IRC and Schedule D's design speeds |
-| **Project · Estimate** | Project limits, cost totals, formula errors traced to the Total Project Cost |
-| **Completeness** | Required appendices, referenced drawings, unfilled template text |
-| **Standards · Pavement** | Code editions, pavement design re-computed from its own inputs, circular requirements |
-| **Duplicates · Facilities** | Repeated rows, one register of 184 physical structures, Schedule C facilities vs drawings and estimate |
+<p align="center"><img src="docs/img/packs.png" alt="56 rules in 11 packs: Structures 9, Pavement 10, IRC geometry 6, TCS 6, Duplicates 5, Estimate 4, Facilities 4, Standards 4, Completeness 4, Alignment 2, Project 2" width="100%"></p>
 
 > [!TIP]
 > **Circulars are tracked, not guessed.** A coverage matrix lists every circular the contract cites and whether it is actually checked; one without a register entry is a *coverage gap*, never a pass. A later circular that deletes a clause withdraws the checks resting on it (e.g. NHAI Policy Circular 17.5.89/2024 deletes para 10.6.2 of 17.5.82). Scanned circulars are read by local OCR; a person writes the rule.

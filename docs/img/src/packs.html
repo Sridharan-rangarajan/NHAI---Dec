@@ -1,0 +1,34 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  html, body { margin: 0; width: 1280px; height: 404px; overflow: hidden; }
+  body { background: #0B1F3A; color: #fff; font-family: "Segoe UI", system-ui, sans-serif; position: relative; }
+  .grid-bg { position: absolute; inset: 0; background-image: linear-gradient(rgba(191,208,230,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(191,208,230,0.05) 1px, transparent 1px); background-size: 40px 40px; }
+  .wrap { position: absolute; inset: 36px 40px; display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 100px; gap: 16px; }
+  .c { background: #102A4C; border: 1px solid #2F5C98; border-radius: 12px; padding: 14px 16px; box-sizing: border-box; position: relative; }
+  .c h4 { margin: 0 0 6px; font-family: "Bahnschrift", "Segoe UI", sans-serif; font-weight: 600; font-size: 18px; display: flex; align-items: baseline; gap: 10px; }
+  .c h4 code { font-family: "Bahnschrift", "Segoe UI", sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; color: #F59E1B; }
+  .c p { margin: 0; font-size: 13.5px; line-height: 1.4; color: #BFD0E6; }
+  .n { position: absolute; right: 14px; top: 12px; font-family: "Bahnschrift", "Segoe UI", sans-serif; font-size: 13px; color: #8FA6C6; }
+  .n b { color: #fff; font-size: 18px; font-weight: 600; margin-right: 3px; }
+  .total { background: #F59E1B; border-color: #F59E1B; color: #0B1F3A; display: flex; flex-direction: column; justify-content: center; }
+  .total .big { font-family: "Bahnschrift", "Segoe UI", sans-serif; font-weight: 600; font-size: 40px; line-height: 1; }
+  .total p { color: #3D2A06; margin-top: 6px; font-weight: 600; }
+</style></head>
+<body>
+  <div class="grid-bg"></div>
+  <div class="wrap">
+    <div class="c"><span class="n"><b>9</b>rules</span><h4>Structures <code>STR</code></h4><p>Schedule B vs Plan &amp; Profile vs estimate; underpass clearances</p></div>
+    <div class="c"><span class="n"><b>10</b>rules</span><h4>Pavement <code>PAV</code></h4><p>Design traffic and IRC:37 strains re-computed from the report's own inputs</p></div>
+    <div class="c"><span class="n"><b>6</b>rules</span><h4>IRC geometry <code>IRC</code></h4><p>Radius, superelevation, side friction, gradients, sight distance</p></div>
+    <div class="c"><span class="n"><b>6</b>rules</span><h4>TCS <code>TCS</code></h4><p>Cross-section continuity, lengths, coverage and drawings</p></div>
+    <div class="c"><span class="n"><b>5</b>rules</span><h4>Duplicates <code>DUP</code></h4><p>Structures or line items costed or listed twice</p></div>
+    <div class="c"><span class="n"><b>4</b>rules</span><h4>Estimate <code>EST</code></h4><p>Formula errors traced to the Total Project Cost; arithmetic</p></div>
+    <div class="c"><span class="n"><b>4</b>rules</span><h4>Facilities <code>FAC</code></h4><p>Schedule C vs drawings and estimate; bus stops; toll lanes</p></div>
+    <div class="c"><span class="n"><b>4</b>rules</span><h4>Standards <code>STD</code></h4><p>Manual, code editions, cross-section and cited clauses</p></div>
+    <div class="c"><span class="n"><b>4</b>rules</span><h4>Completeness <code>CMP</code></h4><p>Required documents present; no drafting placeholders</p></div>
+    <div class="c"><span class="n"><b>2</b>rules</span><h4>Alignment <code>ALN</code></h4><p>Curve data and KMZ vs the curve report</p></div>
+    <div class="c"><span class="n"><b>2</b>rules</span><h4>Project <code>PRJ</code></h4><p>Stated length and chainages within the project limits</p></div>
+    <div class="c total"><div class="big">56 rules</div><p>11 packs, 41 IRC and circular register entries</p></div>
+  </div>
+</body></html>

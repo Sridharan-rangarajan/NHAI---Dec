@@ -1,0 +1,71 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  html, body { margin: 0; width: 1280px; height: 372px; overflow: hidden; }
+  body { background: #0B1F3A; color: #fff; font-family: "Segoe UI", system-ui, sans-serif; position: relative; }
+  .grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(191,208,230,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(191,208,230,0.05) 1px, transparent 1px); background-size: 40px 40px; }
+  .wrap { position: absolute; inset: 36px 40px 32px; display: flex; flex-direction: column; gap: 22px; }
+  .stages, .lower { display: grid; grid-template-columns: 3fr 3fr 2fr; gap: 22px; }
+  .stage { border: 1px solid rgba(191,208,230,0.18); border-radius: 16px; padding: 18px; background: rgba(255,255,255,0.025); }
+  .st-h { font-family: "Bahnschrift", "Segoe UI", sans-serif; font-size: 15px; letter-spacing: 0.12em; text-transform: uppercase; color: #F59E1B; margin-bottom: 14px; display: flex; gap: 10px; align-items: center; }
+  .st-h b { background: #F59E1B; color: #0B1F3A; width: 24px; height: 24px; border-radius: 50%; display: inline-grid; place-items: center; font-size: 14px; letter-spacing: 0; }
+  .row { display: flex; align-items: stretch; gap: 0; }
+  .box { flex: 1; min-width: 0; background: #102A4C; border: 1px solid #2F5C98; border-radius: 10px; padding: 14px 14px; height: 96px; box-sizing: border-box; }
+  .box h4 { margin: 0 0 6px; font-family: "Bahnschrift", "Segoe UI", sans-serif; font-weight: 600; font-size: 17px; white-space: nowrap; }
+  .box p { margin: 0; font-size: 13.5px; line-height: 1.4; color: #BFD0E6; }
+  .box.hl { border-color: #F59E1B; box-shadow: 0 0 0 1px rgba(245,158,27,0.35) inset; }
+  .arr { width: 26px; flex: none; display: grid; place-items: center; color: #6F8DB8; font-size: 20px; }
+  .between { position: absolute; top: 118px; color: #F59E1B; font-size: 26px; }
+  .sem { background: #FEF3E0; color: #102A4C; border-radius: 12px; padding: 14px 18px; height: 92px; box-sizing: border-box; }
+  .sem h4 { margin: 0 0 6px; font-family: "Bahnschrift", "Segoe UI", sans-serif; font-size: 17px; }
+  .sem p { margin: 0; font-size: 13.5px; line-height: 1.4; color: #33465F; }
+  
+  
+  .pill { border: 1px solid rgba(191,208,230,0.2); border-radius: 12px; padding: 14px 18px; height: 92px; box-sizing: border-box; background: rgba(255,255,255,0.03); }
+  .pill h4 { margin: 0 0 6px; font-family: "Bahnschrift", "Segoe UI", sans-serif; font-size: 17px; color: #fff; }
+  .pill p { margin: 0; font-size: 13.5px; line-height: 1.4; color: #BFD0E6; }
+  .foot { font-family: "Bahnschrift", "Segoe UI", sans-serif; font-size: 16px; color: #8FA6C6; letter-spacing: 0.04em; }
+  .foot b { color: #F59E1B; font-weight: 600; }
+</style></head>
+<body>
+  <div class="grid"></div>
+  <div class="wrap">
+  <div class="stages">
+    <div class="stage">
+      <div class="st-h"><b>1</b>Read</div>
+      <div class="row">
+        <div class="box"><h4>Documents</h4><p>PDF, Excel and KMZ files</p></div>
+        <div class="arr">→</div>
+        <div class="box"><h4>Readers</h4><p>Tables, text, OCR</p></div>
+        <div class="arr">→</div>
+        <div class="box hl"><h4>Facts</h4><p>Value + page or cell</p></div>
+      </div>
+    </div>
+    <div class="stage">
+      <div class="st-h"><b>2</b>Check</div>
+      <div class="row">
+        <div class="box"><h4>Chainage</h4><p>Existing to design</p></div>
+        <div class="arr">→</div>
+        <div class="box"><h4>56 rules</h4><p>11 packs, IRC and circulars</p></div>
+        <div class="arr">→</div>
+        <div class="box hl"><h4>Findings</h4><p>Severity, rule, evidence</p></div>
+      </div>
+    </div>
+    <div class="stage">
+      <div class="st-h"><b>3</b>Officer</div>
+      <div class="row">
+        <div class="box"><h4>Review</h4><p>Accept, reject or ask</p></div>
+        <div class="arr">→</div>
+        <div class="box hl"><h4>Export</h4><p>Excel, PDF and JSON</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="lower">
+  <div class="sem"><h4>Semantic layer: any table layout</h4><p>A lexicon names each column and the cell values must confirm it. Optional AI labels the leftovers, under the same check.</p></div>
+    <div class="pill"><h4>Deterministic</h4><p>Same documents, same findings, every run. No finding comes from a model.</p></div>
+    <div class="pill"><h4>Coverage stated</h4><p>Checks that could not run are listed with the reason, never as passed.</p></div>
+  </div>
+
+  <div class="foot"><b>AI locates · code measures · evidence decides</b></div>
+  </div>
+</body></html>
